@@ -301,7 +301,7 @@ GEM
       ffi (~> 1.1)
     sys-filesystem (1.5.5)
       ffi (~> 1.1)
-    sys-uname (1.4.1)
+    sys-uname (1.5.0)
       ffi (~> 1.1)
       memoist3 (~> 1.0.0)
     sys-uptime (0.8.0)
@@ -350,7 +350,7 @@ DEPENDENCIES
   solid_queue
   sys-cpu (~> 1.0)
   sys-filesystem (~> 1.4)
-  sys-uname (~> 1.2)
+  sys-uname (~> 1.5)
   sys-uptime (~> 0.7)
   thruster
   tzinfo-data
@@ -461,7 +461,7 @@ CHECKSUMS
   stringio (3.2.0) sha256=c37cb2e58b4ffbd33fe5cd948c05934af997b36e0b6ca6fdf43afa234cf222e1
   sys-cpu (1.1.0) sha256=72996f84346fdb9b5e6c2ded505ad87c2ae5f66c0b5bf4480c09c04e132c098f
   sys-filesystem (1.5.5) sha256=6f995890a734b9f0aa55df5e09d99adeb9fd1c288f2c4097269a1f8c95e15033
-  sys-uname (1.4.1) sha256=ed2278ec670ee8af5eb5420d3a98e22188051f6241180db7c779993db2739a16
+  sys-uname (1.5.0) sha256=15286961bc583796424135e2e4949c54f2943997c7b1a23470b70e5d021c3053
   sys-uptime (0.8.0) sha256=d01c88eba8f21e36ea58bbde3d1da3fb46bee4489f5ad1330948b3e4bed4db73
   sys-uptime (0.8.0-universal-mingw32) sha256=b16c382776b72890767a2297b332b264fd063d20258e0ebcab595b4baeee04a8
   thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
