@@ -39,7 +39,7 @@ gem "image_processing", "~> 1.2"
 # gem "rack-cors"
 
 # System metrics collection
-gem "sys-cpu", "~> 1.0"
+gem "sys-cpu", "~> 1.2"
 gem "sys-filesystem", "~> 1.4"
 gem "sys-uname", "~> 1.2"
 gem "sys-uptime", "~> 0.7"
