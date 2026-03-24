@@ -41,7 +41,7 @@ gem "image_processing", "~> 1.2"
 # System metrics collection
 gem "sys-cpu", "~> 1.0"
 gem "sys-filesystem", "~> 1.4"
-gem "sys-uname", "~> 1.2"
+gem "sys-uname", "~> 1.5"
 gem "sys-uptime", "~> 0.7"
 gem "dotenv-rails", "~> 2.8"
 
